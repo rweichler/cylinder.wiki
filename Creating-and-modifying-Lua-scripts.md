@@ -32,7 +32,7 @@ I am going to be using Cyberduck for this tutorial, but any program will work ju
 
 #### Linux
 
-Lookup the `scp` command. This entire tutorial is mostly irrelevant to you.
+Lookup the `scp` command.
 
 ## Connect to your phone
 
