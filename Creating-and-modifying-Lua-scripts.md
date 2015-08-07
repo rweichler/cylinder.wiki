@@ -1,6 +1,8 @@
-This article will **not** go into how to program your own scripts. Just how to put them on your device.
+**Disclaimer:** This article will **not** go into how to program your own scripts. Just how to put them on your device.
 
-For a tl;dr of this article, make a folder in /Library/Cylinder (e.g. /Library/Cylinder/r333d), and put your scripts in that folder using SCP (or iFile, MobileTerminal, or whatever). They have to have the .lua extension.
+## tl;dr
+
+For a tl;dr of this article, make a folder in `/Library/Cylinder` (e.g. `/Library/Cylinder/r333d`), and put your scripts in that folder using SCP (or iFile, MobileTerminal, or whatever). They have to have the `.lua` extension.
 
 ## Install OpenSSH
 
